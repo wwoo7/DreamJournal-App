@@ -1,0 +1,1967 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProcessingView renders a pipeline phase with progress 1`] = `
+<LinearGradient
+  colors={
+    [
+      "#AEB0DD",
+      "#D7A9D5",
+      "#F0A6CB",
+      "#CBBEE6",
+    ]
+  }
+  end={
+    {
+      "x": 0.5,
+      "y": 1,
+    }
+  }
+  start={
+    {
+      "x": 0.5,
+      "y": 0,
+    }
+  }
+  style={
+    {
+      "flex": 1,
+    }
+  }
+>
+  <SafeAreaView
+    edges={
+      [
+        "top",
+        "bottom",
+      ]
+    }
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "justifyContent": "center",
+        "paddingHorizontal": 40,
+      }
+    }
+    testID="processing-screen"
+  >
+    <Text
+      accessibilityLiveRegion="polite"
+      className="font-mono text-headline text-ink "
+      style={
+        {
+          "textAlign": "center",
+        }
+      }
+      testID="processing-phase"
+    >
+      Writing a summary…
+    </Text>
+    <View
+      style={
+        {
+          "flexDirection": "row",
+          "gap": 8,
+          "marginTop": 28,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "backgroundColor": "#1A1714",
+            "borderRadius": 999,
+            "height": 6,
+            "width": 32,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "backgroundColor": "#1A1714",
+            "borderRadius": 999,
+            "height": 6,
+            "width": 32,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "backgroundColor": "#E7DCCB",
+            "borderRadius": 999,
+            "height": 6,
+            "width": 32,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "backgroundColor": "#E7DCCB",
+            "borderRadius": 999,
+            "height": 6,
+            "width": 32,
+          }
+        }
+      />
+    </View>
+  </SafeAreaView>
+</LinearGradient>
+`;
+
+exports[`RecordView renders the recording state 1`] = `
+<LinearGradient
+  colors={
+    [
+      "#AEB0DD",
+      "#D7A9D5",
+      "#F0A6CB",
+      "#CBBEE6",
+    ]
+  }
+  end={
+    {
+      "x": 0.5,
+      "y": 1,
+    }
+  }
+  start={
+    {
+      "x": 0.5,
+      "y": 0,
+    }
+  }
+  style={
+    {
+      "flex": 1,
+    }
+  }
+>
+  <SafeAreaView
+    edges={
+      [
+        "top",
+        "bottom",
+      ]
+    }
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+      }
+    }
+    testID="record-screen"
+  >
+    <View
+      style={
+        {
+          "marginTop": 104,
+        }
+      }
+    >
+      <Text
+        className="font-mono text-headline text-ink "
+      >
+        Recording your dream...
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "flex": 1,
+          "justifyContent": "center",
+        }
+      }
+    >
+      <RNSVGSvgView
+        bbHeight={140}
+        bbWidth={615}
+        focusable={false}
+        height={140}
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "flex": 0,
+              "height": 140,
+              "width": 615,
+            },
+          ]
+        }
+        testID="record-waveform"
+        width={615}
+      >
+        <RNSVGGroup
+          fill={
+            {
+              "payload": 4278190080,
+              "type": 0,
+            }
+          }
+        >
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={0}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5043730986116701}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={7}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5115298987303127}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={14}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5203084476754746}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={21}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5303140048024565}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={28}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5413140778307086}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={35}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5531447363617608}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={42}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5656781825108274}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={49}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5788081576153554}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={56}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5924423289527878}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={63}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6064979189100178}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={70}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6208990239325201}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={77}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6355748906214754}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={84}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6504587694932965}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={91}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6654871352114197}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={98}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.135319176917908}
+            opacity={0.680599148836671}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={105}
+            y={67.93234041154105}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.481925962323963}
+            opacity={0.6957362852334805}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={112}
+            y={67.75903701883801}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.8278150083501075}
+            opacity={0.710842076257526}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={119}
+            y={67.58609249582494}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.171736440155023}
+            opacity={0.7258619369244721}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={126}
+            y={67.41413177992249}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.512480909094373}
+            opacity={0.7407430521246572}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={133}
+            y={67.24375954545282}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.848878024571587}
+            opacity={0.7554343081383166}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={140}
+            y={67.07556098771421}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={6.179795552805654}
+            opacity={0.7698862576438805}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={147}
+            y={66.91010222359718}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={6.504139192671498}
+            opacity={0.7840511099283942}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={154}
+            y={66.74793040366426}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={6.820852786744679}
+            opacity={0.7978827401043387}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={161}
+            y={66.58957360662767}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.128918859663758}
+            opacity={0.811336712621185}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={168}
+            y={66.43554057016811}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.427359400425692}
+            opacity={0.8243703154300817}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={175}
+            y={66.28632029978715}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.715236823189423}
+            opacity={0.8369426019444138}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={182}
+            y={66.14238158840529}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.991655054531489}
+            opacity={0.8490144385228232}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={189}
+            y={66.00417247273425}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.255760705194326}
+            opacity={0.8605485556422211}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={196}
+            y={65.87211964740284}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.506744292101471}
+            opacity={0.8715096012660775}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={203}
+            y={65.74662785394926}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.743841482418752}
+            opacity={0.8818641951755083}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={210}
+            y={65.62807925879062}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.966334336166385}
+            opacity={0.89158098323708}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={217}
+            y={65.5168328319168}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.17355252765711}
+            opacity={0.9006306907458947}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={224}
+            y={65.41322373617145}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.364874529084657}
+            opacity={0.9089861741156925}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={231}
+            y={65.31756273545767}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.539728742087894}
+            opacity={0.9166224702969286}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={238}
+            y={65.23013562895605}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.69759456519679}
+            opacity={0.9235168433946579}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={245}
+            y={65.1512027174016}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.838003386823685}
+            opacity={0.9296488280348076}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={252}
+            y={65.08099830658816}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.960539494969629}
+            opacity={0.9350002690932}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={259}
+            y={65.01973025251519}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.064840896126942}
+            opacity={0.93955535745896}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={266}
+            y={64.96757955193652}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.150600037018613}
+            opacity={0.9433006615545784}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={273}
+            y={64.92469998149069}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.217564423856185}
+            opacity={0.9462251543803653}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={280}
+            y={64.89121778807191}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.265537134747307}
+            opacity={0.9483202358924969}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={287}
+            y={64.86723143262634}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.29437722176292}
+            opacity={0.9495797505622392}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={294}
+            y={64.85281138911854}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.304000000000002}
+            opacity={0.95}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={301}
+            y={64.848}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.29437722176292}
+            opacity={0.9495797505622392}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={308}
+            y={64.85281138911854}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.265537134747307}
+            opacity={0.9483202358924969}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={315}
+            y={64.86723143262634}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.217564423856185}
+            opacity={0.9462251543803653}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={322}
+            y={64.89121778807191}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.150600037018613}
+            opacity={0.9433006615545785}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={329}
+            y={64.92469998149069}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.064840896126944}
+            opacity={0.9395553574589601}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={336}
+            y={64.96757955193652}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.960539494969629}
+            opacity={0.9350002690932}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={343}
+            y={65.01973025251519}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.838003386823685}
+            opacity={0.9296488280348076}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={350}
+            y={65.08099830658816}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.697594565196791}
+            opacity={0.9235168433946579}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={357}
+            y={65.1512027174016}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.539728742087894}
+            opacity={0.9166224702969286}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={364}
+            y={65.23013562895605}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.364874529084657}
+            opacity={0.9089861741156925}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={371}
+            y={65.31756273545767}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.17355252765711}
+            opacity={0.9006306907458947}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={378}
+            y={65.41322373617145}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.966334336166385}
+            opacity={0.89158098323708}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={385}
+            y={65.5168328319168}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.743841482418754}
+            opacity={0.8818641951755084}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={392}
+            y={65.62807925879062}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.506744292101471}
+            opacity={0.8715096012660775}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={399}
+            y={65.74662785394926}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={8.255760705194326}
+            opacity={0.8605485556422212}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={406}
+            y={65.87211964740284}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.991655054531489}
+            opacity={0.8490144385228232}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={413}
+            y={66.00417247273425}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.715236823189423}
+            opacity={0.8369426019444139}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={420}
+            y={66.14238158840529}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.427359400425692}
+            opacity={0.8243703154300817}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={427}
+            y={66.28632029978715}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={7.128918859663761}
+            opacity={0.8113367126211852}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={434}
+            y={66.43554057016811}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={6.8208527867446795}
+            opacity={0.7978827401043387}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={441}
+            y={66.58957360662767}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={6.504139192671498}
+            opacity={0.7840511099283942}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={448}
+            y={66.74793040366426}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={6.1797955528056585}
+            opacity={0.7698862576438806}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={455}
+            y={66.91010222359716}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.8488780245715875}
+            opacity={0.7554343081383166}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={462}
+            y={67.07556098771421}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.512480909094376}
+            opacity={0.7407430521246573}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={469}
+            y={67.24375954545282}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.171736440155024}
+            opacity={0.7258619369244721}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={476}
+            y={67.41413177992249}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.8278150083501075}
+            opacity={0.710842076257526}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={483}
+            y={67.58609249582494}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.481925962323966}
+            opacity={0.6957362852334806}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={490}
+            y={67.75903701883801}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.135319176917909}
+            opacity={0.6805991488366712}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={497}
+            y={67.93234041154105}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6654871352114196}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={504}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6504587694932966}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={511}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6355748906214754}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={518}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6208990239325203}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={525}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.6064979189100178}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={532}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={5.291809764052921}
+            opacity={0.5924423289527878}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={539}
+            y={67.35409511797354}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={11.2783230009531}
+            opacity={0.5788081576153555}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={546}
+            y={64.36083849952345}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={15.038844279812567}
+            opacity={0.5656781825108274}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={553}
+            y={62.48057786009372}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={9.126722724526406}
+            opacity={0.5531447363617609}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={560}
+            y={65.43663863773679}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={10.642506449190556}
+            opacity={0.5413140778307087}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={567}
+            y={64.67874677540472}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5303140048024566}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={574}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4.068910316490618}
+            opacity={0.5203084476754745}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={581}
+            y={67.96554484175469}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5115298987303127}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={588}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5043730986116702}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={595}
+            y={68}
+          />
+          <RNSVGRect
+            fill={
+              {
+                "payload": 4293889982,
+                "type": 0,
+              }
+            }
+            height={4}
+            opacity={0.5}
+            propList={
+              [
+                "fill",
+              ]
+            }
+            rx={2}
+            width={4}
+            x={602}
+            y={68}
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+    </View>
+    <View
+      style={
+        {
+          "marginBottom": 56,
+        }
+      }
+    >
+      <View
+        accessibilityLabel="Stop recording"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": false,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 1,
+          }
+        }
+        testID="record-stop"
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 999,
+                "justifyContent": "center",
+                "overflow": "hidden",
+              },
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 16,
+                "paddingLeft": 8,
+                "paddingRight": 30,
+                "paddingVertical": 8,
+              },
+              {
+                "backgroundColor": "rgba(255,255,255,0.5)",
+                "borderColor": "#E7DCCB",
+                "borderWidth": 1,
+              },
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "backgroundColor": "#1A1714",
+                "borderRadius": 29,
+                "height": 58,
+                "justifyContent": "center",
+                "width": 58,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "backgroundColor": "#F2E8DA",
+                  "borderRadius": 6,
+                  "height": 21,
+                  "width": 21,
+                }
+              }
+            />
+          </View>
+          <Text
+            className="font-mono-bold text-title text-ink text-ink"
+          >
+            02:37
+          </Text>
+        </View>
+      </View>
+    </View>
+  </SafeAreaView>
+</LinearGradient>
+`;

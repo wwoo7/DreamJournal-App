@@ -1,0 +1,1371 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArchiveView lists dreams newest-first 1`] = `
+<View
+  className="flex-1 bg-paper"
+  testID="archive-screen"
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 40,
+          "paddingHorizontal": 24,
+          "paddingTop": 46,
+        },
+        undefined,
+      ]
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+  >
+    <View>
+      <Text
+        className="font-mono-bold text-large-title text-ink "
+        style={
+          {
+            "marginBottom": 16,
+          }
+        }
+        testID="screen-title"
+      >
+        Dream Archive
+      </Text>
+      <View
+        style={
+          {
+            "gap": 12,
+          }
+        }
+      >
+        <View
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="dream-d-flight"
+        >
+          <View
+            className="rounded-card border border-hairline bg-card gap-1.5 p-4"
+            style={
+              [
+                {
+                  "boxShadow": "0px 3px 10px rgba(26, 23, 20, 0.05)",
+                },
+                undefined,
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-micro text-muted "
+            >
+              05/27/2026 - Wednesday
+            </Text>
+            <Text
+              className="font-mono-bold text-title text-ink "
+            >
+              Missing my flight
+            </Text>
+            <View
+              className="flex-row flex-wrap items-center gap-x-3 gap-y-1"
+            >
+              <View
+                className="flex-row items-center gap-1.5"
+              >
+                <View
+                  style={
+                    {
+                      "backgroundColor": "#EF8FB3",
+                      "borderRadius": 4,
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <Text
+                  className="font-mono text-micro text-muted lowercase"
+                >
+                  nightmare
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="dream-d-promo"
+        >
+          <View
+            className="rounded-card border border-hairline bg-card gap-1.5 p-4"
+            style={
+              [
+                {
+                  "boxShadow": "0px 3px 10px rgba(26, 23, 20, 0.05)",
+                },
+                undefined,
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-micro text-muted "
+            >
+              05/25/2026 - Monday
+            </Text>
+            <Text
+              className="font-mono-bold text-title text-ink "
+            >
+              Sudden promotion at my job
+            </Text>
+            <View
+              className="flex-row flex-wrap items-center gap-x-3 gap-y-1"
+            >
+              <View
+                className="flex-row items-center gap-1.5"
+              >
+                <View
+                  style={
+                    {
+                      "backgroundColor": "#74C77E",
+                      "borderRadius": 4,
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <Text
+                  className="font-mono text-micro text-muted lowercase"
+                >
+                  happy
+                </Text>
+              </View>
+              <View
+                className="flex-row items-center gap-1.5"
+              >
+                <View
+                  style={
+                    {
+                      "backgroundColor": "#4FAE6E",
+                      "borderRadius": 4,
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <Text
+                  className="font-mono text-micro text-muted lowercase"
+                >
+                  wealth
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="dream-d-wedding"
+        >
+          <View
+            className="rounded-card border border-hairline bg-card gap-1.5 p-4"
+            style={
+              [
+                {
+                  "boxShadow": "0px 3px 10px rgba(26, 23, 20, 0.05)",
+                },
+                undefined,
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-micro text-muted "
+            >
+              05/22/2026 - Friday
+            </Text>
+            <Text
+              className="font-mono-bold text-title text-ink "
+            >
+              Attending my friend's wedding
+            </Text>
+            <View
+              className="flex-row flex-wrap items-center gap-x-3 gap-y-1"
+            >
+              <View
+                className="flex-row items-center gap-1.5"
+              >
+                <View
+                  style={
+                    {
+                      "backgroundColor": "#E6C24C",
+                      "borderRadius": 4,
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <Text
+                  className="font-mono text-micro text-muted lowercase"
+                >
+                  funny
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="dream-d-mango"
+        >
+          <View
+            className="rounded-card border border-hairline bg-card gap-1.5 p-4"
+            style={
+              [
+                {
+                  "boxShadow": "0px 3px 10px rgba(26, 23, 20, 0.05)",
+                },
+                undefined,
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-micro text-muted "
+            >
+              05/19/2026 - Tuesday
+            </Text>
+            <Text
+              className="font-mono-bold text-title text-ink "
+            >
+              Fridge full of mangoes
+            </Text>
+            <View
+              className="flex-row flex-wrap items-center gap-x-3 gap-y-1"
+            >
+              <View
+                className="flex-row items-center gap-1.5"
+              >
+                <View
+                  style={
+                    {
+                      "backgroundColor": "#C7A579",
+                      "borderRadius": 4,
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <Text
+                  className="font-mono text-micro text-muted lowercase"
+                >
+                  weird
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    pointerEvents="box-none"
+    style={
+      {
+        "height": 46,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#F2E8DA",
+            "borderBottomColor": "#E7DCCB",
+            "borderBottomWidth": 1,
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {},
+        ]
+      }
+    />
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "bottom": 0,
+          "height": 46,
+          "left": 0,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "right": 0,
+        }
+      }
+    >
+      <View
+        pointerEvents="none"
+        style={
+          [
+            {
+              "alignItems": "center",
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+            },
+            {},
+          ]
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          numberOfLines={1}
+        >
+          Dream Archive
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      />
+    </View>
+  </View>
+</View>
+`;
+
+exports[`DetailView renders a dream with transcript, summary and topics 1`] = `
+<View
+  className="flex-1 bg-paper"
+  testID="dream-detail"
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 40,
+          "paddingHorizontal": 24,
+          "paddingTop": 46,
+        },
+        undefined,
+      ]
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+  >
+    <View>
+      <Text
+        className="font-mono-bold text-large-title text-ink "
+        style={
+          {
+            "marginBottom": 16,
+          }
+        }
+        testID="screen-title"
+      >
+        Missing my flight
+      </Text>
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "flexWrap": "wrap",
+            "gap": 8,
+            "marginTop": 2,
+          }
+        }
+      >
+        <Text
+          className="font-mono text-micro text-muted "
+        >
+          05/27/2026 - Wednesday
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <Text
+            className="font-mono text-micro text-muted "
+          >
+            •
+          </Text>
+          <View
+            style={
+              {
+                "backgroundColor": "#EF8FB3",
+                "borderRadius": 4,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
+          <Text
+            className="font-mono text-micro text-muted lowercase"
+          >
+            nightmare
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 30,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 12,
+            }
+          }
+        >
+          Transcript (08:23)
+        </Text>
+        <View
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="transcript-preview"
+        >
+          <View
+            style={
+              {
+                "maxHeight": 120,
+                "overflow": "hidden",
+              }
+            }
+          >
+            <Text
+              className="font-mono text-body text-ink-soft leading-6"
+            >
+              Okay so I'm at the airport and I already know I'm late, like I can feel it before anything even happens. I'm looking for my gate but the numbers keep climbing. 40, 50, 60, and mine's always further down, and the hallway just keeps getting longer. I’m trying to run but my legs feel frozen, and when I try to shout for them to hold the plane nothing comes out.
+            </Text>
+          </View>
+          <LinearGradient
+            colors={
+              [
+                "rgba(242, 232, 218, 0)",
+                "#F2E8DA",
+              ]
+            }
+            pointerEvents="none"
+            style={
+              {
+                "bottom": 0,
+                "height": 80,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+              }
+            }
+          />
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 30,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 12,
+            }
+          }
+        >
+          Summary
+        </Text>
+        <Text
+          className="font-mono text-body text-ink-soft leading-6"
+        >
+          This nightmare circles a familiar theme: running out of time and losing control no matter how hard you push against it. The stretching terminal, frozen legs, and silent shouting suggest a part of you feels unable to keep pace with something in your waking life right now.
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 30,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 12,
+            }
+          }
+        >
+          Topics
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "flexWrap": "wrap",
+              "gap": 10,
+              "justifyContent": "center",
+            }
+          }
+          testID="topic-blobs"
+        >
+          <View
+            accessibilityLabel="Topic Work"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "alignItems": "center",
+                "height": 188,
+                "justifyContent": "center",
+                "width": 188,
+              }
+            }
+            testID="topic-blob-0"
+          >
+            <RNSVGSvgView
+              bbHeight={188}
+              bbWidth={188}
+              focusable={false}
+              height={188}
+              style={
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "borderWidth": 0,
+                  },
+                  {
+                    "position": "absolute",
+                  },
+                  {
+                    "flex": 0,
+                    "height": 188,
+                    "width": 188,
+                  },
+                ]
+              }
+              width={188}
+            >
+              <RNSVGGroup
+                fill={
+                  {
+                    "payload": 4278190080,
+                    "type": 0,
+                  }
+                }
+              >
+                <RNSVGDefs>
+                  <RNSVGRadialGradient
+                    cx="50%"
+                    cy="50%"
+                    fx="50%"
+                    fy="50%"
+                    gradient={
+                      [
+                        0,
+                        -511784483,
+                        0.55,
+                        1702808029,
+                        1,
+                        8309213,
+                      ]
+                    }
+                    gradientTransform={null}
+                    gradientUnits={0}
+                    name="topic-g0"
+                    rx="50%"
+                    ry="50%"
+                  />
+                </RNSVGDefs>
+                <RNSVGCircle
+                  cx={94}
+                  cy={94}
+                  fill={
+                    {
+                      "brushRef": "topic-g0",
+                      "type": 1,
+                    }
+                  }
+                  propList={
+                    [
+                      "fill",
+                    ]
+                  }
+                  r={94}
+                />
+              </RNSVGGroup>
+            </RNSVGSvgView>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "textAlign": "center",
+                }
+              }
+            >
+              Work
+            </Text>
+          </View>
+          <View
+            accessibilityLabel="Topic Time"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "alignItems": "center",
+                "height": 179,
+                "justifyContent": "center",
+                "width": 179,
+              }
+            }
+            testID="topic-blob-1"
+          >
+            <RNSVGSvgView
+              bbHeight={179}
+              bbWidth={179}
+              focusable={false}
+              height={179}
+              style={
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "borderWidth": 0,
+                  },
+                  {
+                    "position": "absolute",
+                  },
+                  {
+                    "flex": 0,
+                    "height": 179,
+                    "width": 179,
+                  },
+                ]
+              }
+              width={179}
+            >
+              <RNSVGGroup
+                fill={
+                  {
+                    "payload": 4278190080,
+                    "type": 0,
+                  }
+                }
+              >
+                <RNSVGDefs>
+                  <RNSVGRadialGradient
+                    cx="50%"
+                    cy="50%"
+                    fx="50%"
+                    fy="50%"
+                    gradient={
+                      [
+                        0,
+                        -663959698,
+                        0.55,
+                        1634518894,
+                        1,
+                        7128942,
+                      ]
+                    }
+                    gradientTransform={null}
+                    gradientUnits={0}
+                    name="topic-g1"
+                    rx="50%"
+                    ry="50%"
+                  />
+                </RNSVGDefs>
+                <RNSVGCircle
+                  cx={89.5}
+                  cy={89.5}
+                  fill={
+                    {
+                      "brushRef": "topic-g1",
+                      "type": 1,
+                    }
+                  }
+                  propList={
+                    [
+                      "fill",
+                    ]
+                  }
+                  r={89.5}
+                />
+              </RNSVGGroup>
+            </RNSVGSvgView>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "textAlign": "center",
+                }
+              }
+            >
+              Time
+            </Text>
+          </View>
+          <View
+            accessibilityLabel="Topic Conflict"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "alignItems": "center",
+                "height": 156,
+                "justifyContent": "center",
+                "width": 156,
+              }
+            }
+            testID="topic-blob-2"
+          >
+            <RNSVGSvgView
+              bbHeight={156}
+              bbWidth={156}
+              focusable={false}
+              height={156}
+              style={
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "borderWidth": 0,
+                  },
+                  {
+                    "position": "absolute",
+                  },
+                  {
+                    "flex": 0,
+                    "height": 156,
+                    "width": 156,
+                  },
+                ]
+              }
+              width={156}
+            >
+              <RNSVGGroup
+                fill={
+                  {
+                    "payload": 4278190080,
+                    "type": 0,
+                  }
+                }
+              >
+                <RNSVGDefs>
+                  <RNSVGRadialGradient
+                    cx="50%"
+                    cy="50%"
+                    fx="50%"
+                    fy="50%"
+                    gradient={
+                      [
+                        0,
+                        -1024286288,
+                        0.55,
+                        1475518896,
+                        1,
+                        15901104,
+                      ]
+                    }
+                    gradientTransform={null}
+                    gradientUnits={0}
+                    name="topic-g2"
+                    rx="50%"
+                    ry="50%"
+                  />
+                </RNSVGDefs>
+                <RNSVGCircle
+                  cx={78}
+                  cy={78}
+                  fill={
+                    {
+                      "brushRef": "topic-g2",
+                      "type": 1,
+                    }
+                  }
+                  propList={
+                    [
+                      "fill",
+                    ]
+                  }
+                  r={78}
+                />
+              </RNSVGGroup>
+            </RNSVGSvgView>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "textAlign": "center",
+                }
+              }
+            >
+              Conflict
+            </Text>
+          </View>
+          <View
+            accessibilityLabel="Topic Money"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "alignItems": "center",
+                "height": 138,
+                "justifyContent": "center",
+                "width": 138,
+              }
+            }
+            testID="topic-blob-3"
+          >
+            <RNSVGSvgView
+              bbHeight={138}
+              bbWidth={138}
+              focusable={false}
+              height={138}
+              style={
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "borderWidth": 0,
+                  },
+                  {
+                    "position": "absolute",
+                  },
+                  {
+                    "flex": 0,
+                    "height": 138,
+                    "width": 138,
+                  },
+                ]
+              }
+              width={138}
+            >
+              <RNSVGGroup
+                fill={
+                  {
+                    "payload": 4278190080,
+                    "type": 0,
+                  }
+                }
+              >
+                <RNSVGDefs>
+                  <RNSVGRadialGradient
+                    cx="50%"
+                    cy="50%"
+                    fx="50%"
+                    fy="50%"
+                    gradient={
+                      [
+                        0,
+                        -1327516342,
+                        0.55,
+                        1340061002,
+                        1,
+                        14660938,
+                      ]
+                    }
+                    gradientTransform={null}
+                    gradientUnits={0}
+                    name="topic-g3"
+                    rx="50%"
+                    ry="50%"
+                  />
+                </RNSVGDefs>
+                <RNSVGCircle
+                  cx={69}
+                  cy={69}
+                  fill={
+                    {
+                      "brushRef": "topic-g3",
+                      "type": 1,
+                    }
+                  }
+                  propList={
+                    [
+                      "fill",
+                    ]
+                  }
+                  r={69}
+                />
+              </RNSVGGroup>
+            </RNSVGSvgView>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "textAlign": "center",
+                }
+              }
+            >
+              Money
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "marginBottom": 8,
+            "marginTop": 36,
+          }
+        }
+        testID="detail-delete"
+      >
+        <Text
+          className="font-mono text-callout text-ink-soft text-danger"
+        >
+          Delete dream
+        </Text>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    pointerEvents="box-none"
+    style={
+      {
+        "height": 46,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#F2E8DA",
+            "borderBottomColor": "#E7DCCB",
+            "borderBottomWidth": 1,
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {},
+        ]
+      }
+    />
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "bottom": 0,
+          "height": 46,
+          "left": 0,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "right": 0,
+        }
+      }
+    >
+      <View
+        accessibilityLabel="Back"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        hitSlop={14}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="header-back"
+      >
+        <Text
+          className="font-mono-bold text-title text-ink text-ink"
+        >
+          ←
+        </Text>
+      </View>
+      <View
+        pointerEvents="none"
+        style={
+          [
+            {
+              "alignItems": "center",
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+            },
+            {},
+          ]
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          numberOfLines={1}
+        >
+          Missing my flight
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      />
+      <View
+        accessibilityLabel="Edit dream"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        hitSlop={12}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="detail-edit"
+      >
+        <Text
+          className="font-mono text-callout text-ink-soft text-ink"
+        >
+          edit
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

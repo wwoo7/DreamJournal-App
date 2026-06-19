@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Semantic color variables — Vibrant defaults (the mockup palette). ThemeProvider
+   overrides these at runtime for the Calm / Dusk palettes via NativeWind vars(). */
+:root {
+  --paper: #f2e8da;
+  --paper-edge: #efe3d2;
+  --card: #f4ece1;
+  --card-alt: #f8f2e9;
+  --ink: #1a1714;
+  --ink-soft: #6e655a;
+  --muted: #a89c8b;
+  --hairline: #e7dccb;
+  --tab-bar: #ead9c1;
+  --tab-active: #e7daec;
+  --danger: #c8553d;
+}

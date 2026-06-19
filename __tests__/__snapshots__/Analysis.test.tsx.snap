@@ -1,0 +1,1463 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ChatView greeting empty state shows the memory-seeded greeting headings when there are no messages 1`] = `
+<SafeAreaView
+  className="flex-1 bg-paper"
+  edges={
+    [
+      "top",
+      "bottom",
+    ]
+  }
+  testID="chat-screen"
+>
+  <View
+    className="flex-row items-center justify-between px-6 pt-1 pb-2"
+  >
+    <View
+      accessibilityLabel="Open reports"
+      accessibilityRole="link"
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      hitSlop={10}
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      testID="chat-reports"
+    >
+      <Text
+        className="font-mono text-callout text-ink-soft text-ink-soft lowercase"
+      >
+        reports
+      </Text>
+    </View>
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "gap": 20,
+        }
+      }
+    >
+      <View
+        accessibilityLabel="New chat"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        hitSlop={10}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="chat-new"
+      >
+        <Text
+          className="font-mono text-callout text-ink-soft text-ink-soft lowercase"
+        >
+          new chat
+        </Text>
+      </View>
+      <View
+        accessibilityLabel="Open chat history"
+        accessibilityRole="link"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        hitSlop={10}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="chat-history"
+      >
+        <Text
+          className="font-mono text-callout text-ink-soft text-ink-soft lowercase"
+        >
+          history
+        </Text>
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "justifyContent": "center",
+        "paddingHorizontal": 34,
+      }
+    }
+    testID="chat-greeting"
+  >
+    <Text
+      className="font-mono text-body text-ink-soft font-mono-bold text-ink"
+      style={
+        {
+          "fontSize": 21,
+          "lineHeight": 30,
+          "textAlign": "center",
+        }
+      }
+    >
+      Hi Jessica, did you get that promotion?
+    </Text>
+    <Text
+      className="font-mono text-body text-ink-soft font-mono text-ink-soft"
+      style={
+        {
+          "fontSize": 12,
+          "lineHeight": 18,
+          "marginTop": 14,
+          "opacity": 0.8,
+          "textAlign": "center",
+        }
+      }
+    >
+      Chat with your private
+Dream Journal AI.
+    </Text>
+  </View>
+  <View
+    onLayout={[Function]}
+    style={
+      {
+        "paddingBottom": 0,
+      }
+    }
+  >
+    <View
+      className="flex-row items-end"
+      style={
+        {
+          "gap": 8,
+          "paddingBottom": 6,
+          "paddingHorizontal": 16,
+          "paddingTop": 4,
+        }
+      }
+    >
+      <View
+        className="flex-1 rounded-card border border-hairline bg-card"
+        style={
+          {
+            "justifyContent": "center",
+            "minHeight": 46,
+            "paddingHorizontal": 16,
+          }
+        }
+      >
+        <TextInput
+          multiline={true}
+          onChangeText={[Function]}
+          placeholder="Ask about your dreams…"
+          placeholderTextColor="#A89C8B"
+          style={
+            {
+              "color": "#1A1714",
+              "fontFamily": "SpaceMono",
+              "fontSize": 14,
+              "lineHeight": 20,
+              "maxHeight": 96,
+              "paddingVertical": 12,
+            }
+          }
+          testID="chat-input"
+          value=""
+        />
+      </View>
+      <View
+        accessibilityLabel="Voice input"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": false,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 1,
+          }
+        }
+        testID="chat-mic"
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 23,
+                "justifyContent": "center",
+                "overflow": "hidden",
+              },
+              {
+                "height": 46,
+                "width": 46,
+              },
+              {
+                "backgroundColor": "rgba(255,255,255,0.5)",
+                "borderColor": "#E7DCCB",
+                "borderWidth": 1,
+              },
+            ]
+          }
+        >
+          <SymbolView
+            name="mic.fill"
+            size={20}
+            tintColor="#1A1714"
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="Send"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": true,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 0.45,
+          }
+        }
+        testID="chat-send"
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 23,
+                "justifyContent": "center",
+                "overflow": "hidden",
+              },
+              {
+                "height": 46,
+                "width": 46,
+              },
+              {
+                "backgroundColor": "rgba(255,255,255,0.5)",
+                "borderColor": "#E7DCCB",
+                "borderWidth": 1,
+              },
+            ]
+          }
+        >
+          <SymbolView
+            name="arrow.up"
+            size={20}
+            tintColor="#1A1714"
+          />
+        </View>
+      </View>
+    </View>
+  </View>
+</SafeAreaView>
+`;
+
+exports[`ChatView renders the thread with user/assistant bubbles and cited dream chips 1`] = `
+<SafeAreaView
+  className="flex-1 bg-paper"
+  edges={
+    [
+      "top",
+      "bottom",
+    ]
+  }
+  testID="chat-screen"
+>
+  <View
+    className="flex-row items-center gap-3 px-6 pt-1 pb-2"
+  >
+    <View
+      accessibilityLabel="Back"
+      accessibilityRole="button"
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      hitSlop={12}
+      onBlur={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      testID="chat-back"
+    >
+      <Text
+        className="font-mono-bold text-title text-ink text-ink"
+      >
+        ←
+      </Text>
+    </View>
+    <Text
+      className="font-mono-bold text-headline text-ink "
+    >
+      Dream analysis
+    </Text>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      {
+        "gap": 14,
+        "paddingBottom": 16,
+        "paddingHorizontal": 20,
+        "paddingTop": 10,
+      }
+    }
+    data={
+      [
+        {
+          "cited": [
+            {
+              "id": "d-promo",
+              "title": "Sudden promotion at my job",
+            },
+          ],
+          "id": "cm-1",
+          "role": "assistant",
+          "text": "Hi Jessica, did you get that promotion?",
+        },
+        {
+          "cited": [],
+          "id": "cm-2",
+          "role": "user",
+          "text": "Why do I keep dreaming about work?",
+        },
+        {
+          "cited": [
+            {
+              "id": "d-flight",
+              "title": "Missing my flight",
+            },
+          ],
+          "id": "cm-3",
+          "role": "assistant",
+          "text": "That is a meaningful thing to reflect on.",
+        },
+      ]
+    }
+    getItem={[Function]}
+    getItemCount={[Function]}
+    keyExtractor={[Function]}
+    onContentSizeChange={[Function]}
+    onLayout={[Function]}
+    onMomentumScrollBegin={[Function]}
+    onMomentumScrollEnd={[Function]}
+    onScroll={[Function]}
+    onScrollBeginDrag={[Function]}
+    onScrollEndDrag={[Function]}
+    removeClippedSubviews={false}
+    renderItem={[Function]}
+    scrollEventThrottle={0.0001}
+    showsVerticalScrollIndicator={false}
+    stickyHeaderIndices={[]}
+    viewabilityConfigCallbackPairs={[]}
+  >
+    <View>
+      <View
+        onFocusCapture={[Function]}
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          style={
+            {
+              "alignSelf": "flex-start",
+              "gap": 8,
+              "maxWidth": "86%",
+            }
+          }
+          testID="msg-cm-1"
+        >
+          <View
+            className="bg-card border border-hairline"
+            style={
+              {
+                "borderRadius": 18,
+                "paddingHorizontal": 16,
+                "paddingVertical": 12,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-body text-ink-soft text-ink"
+              style={
+                {
+                  "lineHeight": 21,
+                }
+              }
+            >
+              Hi Jessica, did you get that promotion?
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 6,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Open dream: Sudden promotion at my job"
+              accessibilityRole="link"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+              testID="cite-d-promo"
+            >
+              <View
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "borderRadius": 999,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                    },
+                    {
+                      "paddingHorizontal": 12,
+                      "paddingVertical": 6,
+                    },
+                    {
+                      "backgroundColor": "rgba(255,255,255,0.5)",
+                      "borderColor": "#E7DCCB",
+                      "borderWidth": 1,
+                    },
+                  ]
+                }
+              >
+                <Text
+                  className="font-mono text-micro text-muted text-ink-soft"
+                >
+                  ↳ 
+                  Sudden promotion at my job
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        onFocusCapture={[Function]}
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          style={
+            {
+              "alignSelf": "flex-end",
+              "gap": 8,
+              "maxWidth": "86%",
+            }
+          }
+          testID="msg-cm-2"
+        >
+          <View
+            className="bg-tab-active"
+            style={
+              {
+                "borderRadius": 18,
+                "paddingHorizontal": 16,
+                "paddingVertical": 12,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-body text-ink-soft text-ink"
+              style={
+                {
+                  "lineHeight": 21,
+                }
+              }
+            >
+              Why do I keep dreaming about work?
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        onFocusCapture={[Function]}
+        onLayout={[Function]}
+        style={null}
+      >
+        <View
+          style={
+            {
+              "alignSelf": "flex-start",
+              "gap": 8,
+              "maxWidth": "86%",
+            }
+          }
+          testID="msg-cm-3"
+        >
+          <View
+            className="bg-card border border-hairline"
+            style={
+              {
+                "borderRadius": 18,
+                "paddingHorizontal": 16,
+                "paddingVertical": 12,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-body text-ink-soft text-ink"
+              style={
+                {
+                  "lineHeight": 21,
+                }
+              }
+            >
+              That is a meaningful thing to reflect on.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 6,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Open dream: Missing my flight"
+              accessibilityRole="link"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "opacity": 1,
+                }
+              }
+              testID="cite-d-flight"
+            >
+              <View
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "borderRadius": 999,
+                      "justifyContent": "center",
+                      "overflow": "hidden",
+                    },
+                    {
+                      "paddingHorizontal": 12,
+                      "paddingVertical": 6,
+                    },
+                    {
+                      "backgroundColor": "rgba(255,255,255,0.5)",
+                      "borderColor": "#E7DCCB",
+                      "borderWidth": 1,
+                    },
+                  ]
+                }
+              >
+                <Text
+                  className="font-mono text-micro text-muted text-ink-soft"
+                >
+                  ↳ 
+                  Missing my flight
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    onLayout={[Function]}
+    style={
+      {
+        "paddingBottom": 0,
+      }
+    }
+  >
+    <View
+      className="flex-row items-end"
+      style={
+        {
+          "gap": 8,
+          "paddingBottom": 6,
+          "paddingHorizontal": 16,
+          "paddingTop": 4,
+        }
+      }
+    >
+      <View
+        className="flex-1 rounded-card border border-hairline bg-card"
+        style={
+          {
+            "justifyContent": "center",
+            "minHeight": 46,
+            "paddingHorizontal": 16,
+          }
+        }
+      >
+        <TextInput
+          multiline={true}
+          onChangeText={[Function]}
+          placeholder="Ask about your dreams…"
+          placeholderTextColor="#A89C8B"
+          style={
+            {
+              "color": "#1A1714",
+              "fontFamily": "SpaceMono",
+              "fontSize": 14,
+              "lineHeight": 20,
+              "maxHeight": 96,
+              "paddingVertical": 12,
+            }
+          }
+          testID="chat-input"
+          value=""
+        />
+      </View>
+      <View
+        accessibilityLabel="Voice input"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": false,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 1,
+          }
+        }
+        testID="chat-mic"
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 23,
+                "justifyContent": "center",
+                "overflow": "hidden",
+              },
+              {
+                "height": 46,
+                "width": 46,
+              },
+              {
+                "backgroundColor": "rgba(255,255,255,0.5)",
+                "borderColor": "#E7DCCB",
+                "borderWidth": 1,
+              },
+            ]
+          }
+        >
+          <SymbolView
+            name="mic.fill"
+            size={20}
+            tintColor="#1A1714"
+          />
+        </View>
+      </View>
+      <View
+        accessibilityLabel="Send"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": true,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 0.45,
+          }
+        }
+        testID="chat-send"
+      >
+        <View
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 23,
+                "justifyContent": "center",
+                "overflow": "hidden",
+              },
+              {
+                "height": 46,
+                "width": 46,
+              },
+              {
+                "backgroundColor": "rgba(255,255,255,0.5)",
+                "borderColor": "#E7DCCB",
+                "borderWidth": 1,
+              },
+            ]
+          }
+        >
+          <SymbolView
+            name="arrow.up"
+            size={20}
+            tintColor="#1A1714"
+          />
+        </View>
+      </View>
+    </View>
+  </View>
+</SafeAreaView>
+`;
+
+exports[`ChatsView lists past sessions 1`] = `
+<View
+  className="flex-1 bg-paper"
+  testID="chats-screen"
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 40,
+          "paddingHorizontal": 24,
+          "paddingTop": 46,
+        },
+        undefined,
+      ]
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+  >
+    <View>
+      <Text
+        className="font-mono-bold text-large-title text-ink "
+        style={
+          {
+            "marginBottom": 16,
+          }
+        }
+        testID="screen-title"
+      >
+        Chats
+      </Text>
+      <View
+        style={
+          {
+            "gap": 12,
+          }
+        }
+      >
+        <View
+          accessibilityLabel="Open chat: Dream analysis"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="chat-row-c-1"
+        >
+          <View
+            className="rounded-card border border-hairline bg-card p-4"
+            style={
+              [
+                {
+                  "boxShadow": "0px 3px 10px rgba(26, 23, 20, 0.05)",
+                },
+                undefined,
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-micro text-muted "
+            >
+              05/27/2026 - Wednesday
+            </Text>
+            <Text
+              className="font-mono text-body text-ink-soft text-ink"
+              style={
+                {
+                  "marginTop": 4,
+                }
+              }
+            >
+              Dream analysis
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    pointerEvents="box-none"
+    style={
+      {
+        "height": 46,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#F2E8DA",
+            "borderBottomColor": "#E7DCCB",
+            "borderBottomWidth": 1,
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {},
+        ]
+      }
+    />
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "bottom": 0,
+          "height": 46,
+          "left": 0,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "right": 0,
+        }
+      }
+    >
+      <View
+        accessibilityLabel="Back"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        hitSlop={14}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="header-back"
+      >
+        <Text
+          className="font-mono-bold text-title text-ink text-ink"
+        >
+          ←
+        </Text>
+      </View>
+      <View
+        pointerEvents="none"
+        style={
+          [
+            {
+              "alignItems": "center",
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+            },
+            {},
+          ]
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          numberOfLines={1}
+        >
+          Chats
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      />
+      <View
+        accessibilityRole="link"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="chats-new"
+      >
+        <Text
+          className="font-mono text-callout text-ink-soft text-ink "
+        >
+          new chat →
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`ReportsView renders a report card from a cached insight 1`] = `
+<View
+  className="flex-1 bg-paper"
+  testID="reports-screen"
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 40,
+          "paddingHorizontal": 24,
+          "paddingTop": 46,
+        },
+        undefined,
+      ]
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+  >
+    <View>
+      <Text
+        className="font-mono-bold text-large-title text-ink "
+        style={
+          {
+            "marginBottom": 16,
+          }
+        }
+        testID="screen-title"
+      >
+        Reports
+      </Text>
+      <View
+        style={
+          {
+            "gap": 14,
+          }
+        }
+      >
+        <View
+          className="rounded-card border border-hairline bg-card p-5"
+          style={
+            [
+              {
+                "boxShadow": "0px 3px 10px rgba(26, 23, 20, 0.05)",
+              },
+              undefined,
+            ]
+          }
+          testID="report-i-recent"
+        >
+          <Text
+            className="font-mono-bold text-headline text-ink "
+          >
+            Recent topics
+          </Text>
+          <Text
+            className="font-mono text-micro text-muted "
+            style={
+              {
+                "marginTop": 2,
+              }
+            }
+          >
+            Apr 27 – May 27 · last 30 days
+          </Text>
+          <Text
+            className="font-mono text-body text-ink-soft leading-6"
+            style={
+              {
+                "marginTop": 12,
+              }
+            }
+          >
+            In the last 30 days you had many work related dreams. You dreamed of getting a promotion, but also about being treated badly by your colleagues. This is a strong indicator that you're having difficulties winding down after work. Try to include some mental health practices before going to bed to put your mind at ease.
+          </Text>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 8,
+                "marginTop": 14,
+              }
+            }
+          >
+            <View
+              className="rounded-pill border border-hairline bg-paper px-3 py-1"
+            >
+              <Text
+                className="font-mono text-micro text-muted text-ink-soft"
+              >
+                Work
+                 · 
+                3
+              </Text>
+            </View>
+            <View
+              className="rounded-pill border border-hairline bg-paper px-3 py-1"
+            >
+              <Text
+                className="font-mono text-micro text-muted text-ink-soft"
+              >
+                Money
+                 · 
+                2
+              </Text>
+            </View>
+            <View
+              className="rounded-pill border border-hairline bg-paper px-3 py-1"
+            >
+              <Text
+                className="font-mono text-micro text-muted text-ink-soft"
+              >
+                Conflict
+                 · 
+                1
+              </Text>
+            </View>
+          </View>
+          <Text
+            className="font-mono text-callout text-ink-soft text-ink"
+            style={
+              {
+                "marginTop": 14,
+              }
+            }
+          >
+            ✦ 
+            Try a short wind-down routine before bed to put your mind at ease.
+          </Text>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    pointerEvents="box-none"
+    style={
+      {
+        "height": 46,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#F2E8DA",
+            "borderBottomColor": "#E7DCCB",
+            "borderBottomWidth": 1,
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {},
+        ]
+      }
+    />
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "bottom": 0,
+          "height": 46,
+          "left": 0,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "right": 0,
+        }
+      }
+    >
+      <View
+        accessibilityLabel="Back"
+        accessibilityRole="button"
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        hitSlop={14}
+        onBlur={[Function]}
+        onClick={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        testID="header-back"
+      >
+        <Text
+          className="font-mono-bold text-title text-ink text-ink"
+        >
+          ←
+        </Text>
+      </View>
+      <View
+        pointerEvents="none"
+        style={
+          [
+            {
+              "alignItems": "center",
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+            },
+            {},
+          ]
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          numberOfLines={1}
+        >
+          Reports
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      />
+    </View>
+  </View>
+</View>
+`;

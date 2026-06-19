@@ -1,0 +1,520 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OnboardingView renders a later step with a back control and a disabled Continue 1`] = `
+<SafeAreaView
+  className="flex-1 bg-paper"
+  edges={
+    [
+      "top",
+      "bottom",
+    ]
+  }
+  testID="onboarding-screen"
+>
+  <View
+    onLayout={[Function]}
+    style={
+      [
+        {
+          "flex": 1,
+        },
+        {
+          "paddingBottom": 0,
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "flex": 1,
+          "paddingHorizontal": 28,
+          "paddingTop": 8,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "gap": 12,
+            "height": 32,
+          }
+        }
+      >
+        <View
+          accessibilityLabel="Back"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          hitSlop={12}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="onb-back"
+        >
+          <Text
+            className="font-mono-bold text-title text-ink text-ink"
+          >
+            ←
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "flex": 1,
+              "flexDirection": "row",
+              "gap": 6,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#1A1714",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#1A1714",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#1A1714",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#1A1714",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#E7DCCB",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+        </View>
+      </View>
+      <RCTScrollView
+        contentContainerStyle={
+          {
+            "flexGrow": 1,
+          }
+        }
+        keyboardShouldPersistTaps="handled"
+        showsVerticalScrollIndicator={false}
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View>
+          <View
+            style={
+              {
+                "marginTop": 36,
+              }
+            }
+          >
+            <Text
+              className="font-mono-bold text-large-title text-ink "
+              style={
+                {
+                  "lineHeight": 34,
+                }
+              }
+            >
+              Microphone
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flex": 1,
+                "marginTop": 28,
+              }
+            }
+          >
+            <Text>
+              step body
+            </Text>
+          </View>
+        </View>
+      </RCTScrollView>
+      <View
+        style={
+          {
+            "marginBottom": 12,
+            "marginTop": 12,
+          }
+        }
+      >
+        <View
+          accessibilityLabel="Continue"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": true,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 0.45,
+            }
+          }
+          testID="onb-continue"
+        >
+          <View
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 16,
+                  "justifyContent": "center",
+                  "overflow": "hidden",
+                },
+                {
+                  "height": 54,
+                },
+                {
+                  "backgroundColor": "rgba(255,255,255,0.5)",
+                  "borderColor": "#E7DCCB",
+                  "borderWidth": 1,
+                },
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-body text-ink-soft font-mono-bold"
+              style={
+                {
+                  "color": "#F2E8DA",
+                }
+              }
+            >
+              Continue
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </View>
+</SafeAreaView>
+`;
+
+exports[`OnboardingView renders the welcome step (progress, title, footer) with no back 1`] = `
+<SafeAreaView
+  className="flex-1 bg-paper"
+  edges={
+    [
+      "top",
+      "bottom",
+    ]
+  }
+  testID="onboarding-screen"
+>
+  <View
+    onLayout={[Function]}
+    style={
+      [
+        {
+          "flex": 1,
+        },
+        {
+          "paddingBottom": 0,
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "flex": 1,
+          "paddingHorizontal": 28,
+          "paddingTop": 8,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "gap": 12,
+            "height": 32,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flex": 1,
+              "flexDirection": "row",
+              "gap": 6,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "backgroundColor": "#1A1714",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#E7DCCB",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#E7DCCB",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#E7DCCB",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+          <View
+            style={
+              {
+                "backgroundColor": "#E7DCCB",
+                "borderRadius": 999,
+                "flex": 1,
+                "height": 4,
+              }
+            }
+          />
+        </View>
+      </View>
+      <RCTScrollView
+        contentContainerStyle={
+          {
+            "flexGrow": 1,
+          }
+        }
+        keyboardShouldPersistTaps="handled"
+        showsVerticalScrollIndicator={false}
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View>
+          <View
+            style={
+              {
+                "marginTop": 36,
+              }
+            }
+          >
+            <Text
+              className="font-mono-bold text-large-title text-ink "
+              style={
+                {
+                  "lineHeight": 34,
+                }
+              }
+            >
+              Dream Journal
+            </Text>
+            <Text
+              className="font-mono text-body text-ink-soft leading-6"
+              style={
+                {
+                  "marginTop": 12,
+                }
+              }
+            >
+              Capture your dreams by voice.
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "flex": 1,
+                "marginTop": 28,
+              }
+            }
+          />
+        </View>
+      </RCTScrollView>
+      <View
+        style={
+          {
+            "marginBottom": 12,
+            "marginTop": 12,
+          }
+        }
+      >
+        <View
+          accessibilityLabel="Get started"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": false,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+            }
+          }
+          testID="onb-continue"
+        >
+          <View
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 16,
+                  "justifyContent": "center",
+                  "overflow": "hidden",
+                },
+                {
+                  "height": 54,
+                },
+                {
+                  "backgroundColor": "rgba(255,255,255,0.5)",
+                  "borderColor": "#E7DCCB",
+                  "borderWidth": 1,
+                },
+              ]
+            }
+          >
+            <Text
+              className="font-mono text-body text-ink-soft font-mono-bold"
+              style={
+                {
+                  "color": "#F2E8DA",
+                }
+              }
+            >
+              Get started
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </View>
+</SafeAreaView>
+`;

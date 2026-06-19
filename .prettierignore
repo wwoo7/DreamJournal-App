@@ -1,0 +1,9 @@
+node_modules/
+ios/
+android/
+.expo/
+dist/
+verify/
+apptype/
+package-lock.json
+__tests__/__snapshots__/

@@ -1,0 +1,778 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsView renders general, profile and data sections 1`] = `
+<View
+  className="flex-1 bg-paper"
+  testID="settings-screen"
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 40,
+          "paddingHorizontal": 24,
+          "paddingTop": 46,
+        },
+        undefined,
+      ]
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+  >
+    <View>
+      <Text
+        className="font-mono-bold text-large-title text-ink "
+        style={
+          {
+            "marginBottom": 16,
+          }
+        }
+        testID="screen-title"
+      >
+        Settings
+      </Text>
+      <View
+        style={
+          {
+            "marginTop": 20,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          General
+        </Text>
+        <View>
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              App Language
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              English
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Theme"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="theme-row"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Theme
+            </Text>
+            <View
+              className="flex-row items-center gap-2"
+            >
+              <LinearGradient
+                colors={
+                  [
+                    "#74C77E",
+                    "#DFB54A",
+                    "#EF8FB3",
+                  ]
+                }
+                end={
+                  {
+                    "x": 1,
+                    "y": 0,
+                  }
+                }
+                start={
+                  {
+                    "x": 0,
+                    "y": 0,
+                  }
+                }
+                style={
+                  {
+                    "borderRadius": 8,
+                    "height": 16,
+                    "width": 30,
+                  }
+                }
+              />
+              <Text
+                className="font-mono text-callout text-ink-soft text-ink"
+              >
+                Vibrant
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 20,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          Profile
+        </Text>
+        <View
+          accessibilityLabel="Name: Jessica Schaefer"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="row-name"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Name
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              Jessica Schaefer
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Age: 33"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="row-age"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Age
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              33
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Sex: Female"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="row-sex"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Sex
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              Female
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Spoken Language: English"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="row-language"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Spoken Language
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              English
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 20,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          AI
+        </Text>
+        <View
+          accessibilityLabel="Analysis Model: Auto · Deep Analysis"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="model-row"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Analysis Model
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              Auto · Deep Analysis
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Manage models: 1.37 GB"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="manage-models-row"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-muted"
+            >
+              Manage models
+            </Text>
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              1.37 GB
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 20,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          Data
+        </Text>
+        <View
+          accessibilityLabel="Export My Data →"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="export-row"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              Export My Data →
+            </Text>
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Delete My Data"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="delete-row"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-danger"
+            >
+              Delete My Data
+            </Text>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 20,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          Demo
+        </Text>
+        <View
+          accessibilityLabel="Activate Demo mode"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          testID="demo-mode-row"
+        >
+          <View
+            className="flex-row items-center justify-between"
+            style={
+              {
+                "paddingVertical": 18,
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+            >
+              Activate Demo mode
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    pointerEvents="box-none"
+    style={
+      {
+        "height": 46,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#F2E8DA",
+            "borderBottomColor": "#E7DCCB",
+            "borderBottomWidth": 1,
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {},
+        ]
+      }
+    />
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "bottom": 0,
+          "height": 46,
+          "left": 0,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "right": 0,
+        }
+      }
+    >
+      <View
+        pointerEvents="none"
+        style={
+          [
+            {
+              "alignItems": "center",
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+            },
+            {},
+          ]
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          numberOfLines={1}
+        >
+          Settings
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      />
+    </View>
+  </View>
+</View>
+`;

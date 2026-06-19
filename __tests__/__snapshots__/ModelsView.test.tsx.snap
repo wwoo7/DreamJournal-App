@@ -1,0 +1,931 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ModelsView renders models grouped by role with status + actions 1`] = `
+<View
+  className="flex-1 bg-paper"
+  testID="models-screen"
+>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "paddingBottom": 40,
+          "paddingHorizontal": 24,
+          "paddingTop": 46,
+        },
+        undefined,
+      ]
+    }
+    onScroll={[Function]}
+    scrollEventThrottle={16}
+    showsVerticalScrollIndicator={false}
+  >
+    <View>
+      <Text
+        className="font-mono-bold text-large-title text-ink "
+        style={
+          {
+            "marginBottom": 16,
+          }
+        }
+        testID="screen-title"
+      >
+        AI Models
+      </Text>
+      <View
+        style={
+          {
+            "gap": 2,
+            "marginBottom": 8,
+            "marginTop": 4,
+          }
+        }
+      >
+        <Text
+          className="font-mono text-micro text-muted "
+          style={
+            {
+              "color": "#A89C8B",
+            }
+          }
+        >
+          Backend: On-device (Whisper + executorch)
+        </Text>
+        <Text
+          className="font-mono text-micro text-muted "
+          style={
+            {
+              "color": "#A89C8B",
+            }
+          }
+        >
+          Storage used: 863 MB
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 18,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          Speech-to-text
+        </Text>
+        <View
+          style={
+            {
+              "borderBottomColor": "#E7DCCB",
+              "borderBottomWidth": 1,
+              "gap": 8,
+              "paddingVertical": 12,
+            }
+          }
+          testID="model-ggml-small-q5_1"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 8,
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "flexShrink": 1,
+                }
+              }
+            >
+              Whisper small
+            </Text>
+            <Text
+              className="font-mono text-micro text-muted "
+              style={
+                {
+                  "color": "#4FAE6E",
+                }
+              }
+            >
+              Active
+            </Text>
+          </View>
+          <Text
+            className="font-mono text-micro text-muted "
+            style={
+              {
+                "color": "#A89C8B",
+              }
+            }
+          >
+            163 MB · Speech-to-text
+          </Text>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 8,
+                "marginTop": 2,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Delete"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#EF8FB3",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="del-ggml-small-q5_1"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#EF8FB3",
+                  }
+                }
+              >
+                Delete
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Model card ↗"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#E7DCCB",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="card-ggml-small-q5_1"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#1A1714",
+                  }
+                }
+              >
+                Model card ↗
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "borderBottomColor": "#E7DCCB",
+              "borderBottomWidth": 1,
+              "gap": 8,
+              "paddingVertical": 12,
+            }
+          }
+          testID="model-ggml-large-v3-turbo-q5_0"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 8,
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "flexShrink": 1,
+                }
+              }
+            >
+              Whisper large-v3-turbo
+            </Text>
+            <Text
+              className="font-mono text-micro text-muted "
+              style={
+                {
+                  "color": "#A89C8B",
+                }
+              }
+            >
+              On device
+            </Text>
+          </View>
+          <Text
+            className="font-mono text-micro text-muted "
+            style={
+              {
+                "color": "#A89C8B",
+              }
+            }
+          >
+            574 MB · Speech-to-text
+          </Text>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 8,
+                "marginTop": 2,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Activate"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#E7DCCB",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="activate-ggml-large-v3-turbo-q5_0"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#1A1714",
+                  }
+                }
+              >
+                Activate
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Delete"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#EF8FB3",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="del-ggml-large-v3-turbo-q5_0"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#EF8FB3",
+                  }
+                }
+              >
+                Delete
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Model card ↗"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#E7DCCB",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="card-ggml-large-v3-turbo-q5_0"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#1A1714",
+                  }
+                }
+              >
+                Model card ↗
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginTop": 18,
+          }
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          style={
+            {
+              "marginBottom": 2,
+            }
+          }
+        >
+          Analysis (LLM)
+        </Text>
+        <View
+          style={
+            {
+              "borderBottomColor": "#E7DCCB",
+              "borderBottomWidth": 1,
+              "gap": 8,
+              "paddingVertical": 12,
+            }
+          }
+          testID="model-LFM2_5_1_2B_INSTRUCT_QUANTIZED"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 8,
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "flexShrink": 1,
+                }
+              }
+            >
+              LFM2.5 1.2B (quantized)
+            </Text>
+            <Text
+              className="font-mono text-micro text-muted "
+              style={
+                {
+                  "color": "#4FAE6E",
+                }
+              }
+            >
+              Active
+            </Text>
+          </View>
+          <Text
+            className="font-mono text-micro text-muted "
+            style={
+              {
+                "color": "#A89C8B",
+              }
+            }
+          >
+            700 MB · Analysis
+          </Text>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 8,
+                "marginTop": 2,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Delete"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#EF8FB3",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="del-LFM2_5_1_2B_INSTRUCT_QUANTIZED"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#EF8FB3",
+                  }
+                }
+              >
+                Delete
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Model card ↗"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#E7DCCB",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="card-LFM2_5_1_2B_INSTRUCT_QUANTIZED"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#1A1714",
+                  }
+                }
+              >
+                Model card ↗
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "borderBottomColor": "#E7DCCB",
+              "borderBottomWidth": 1,
+              "gap": 8,
+              "paddingVertical": 12,
+            }
+          }
+          testID="model-QWEN3_4B"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 8,
+                "justifyContent": "space-between",
+              }
+            }
+          >
+            <Text
+              className="font-mono text-callout text-ink-soft text-ink"
+              style={
+                {
+                  "flexShrink": 1,
+                }
+              }
+            >
+              Qwen3 4B
+            </Text>
+            <Text
+              className="font-mono text-micro text-muted "
+              style={
+                {
+                  "color": "#A89C8B",
+                }
+              }
+            >
+              Not downloaded
+            </Text>
+          </View>
+          <Text
+            className="font-mono text-micro text-muted "
+            style={
+              {
+                "color": "#A89C8B",
+              }
+            }
+          >
+            2.50 GB · Analysis
+          </Text>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 8,
+                "marginTop": 2,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Download"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#E7DCCB",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="dl-QWEN3_4B"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#1A1714",
+                  }
+                }
+              >
+                Download
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Model card ↗"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": false,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "borderColor": "#E7DCCB",
+                  "borderRadius": 999,
+                  "borderWidth": 1,
+                  "opacity": 1,
+                  "paddingHorizontal": 12,
+                  "paddingVertical": 7,
+                }
+              }
+              testID="card-QWEN3_4B"
+            >
+              <Text
+                className="font-mono text-micro text-muted "
+                style={
+                  {
+                    "color": "#1A1714",
+                  }
+                }
+              >
+                Model card ↗
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+  <View
+    pointerEvents="box-none"
+    style={
+      {
+        "height": 46,
+        "left": 0,
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#F2E8DA",
+            "borderBottomColor": "#E7DCCB",
+            "borderBottomWidth": 1,
+            "bottom": 0,
+            "left": 0,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+          },
+          {},
+        ]
+      }
+    />
+    <View
+      className="flex-row items-center"
+      style={
+        {
+          "bottom": 0,
+          "height": 46,
+          "left": 0,
+          "paddingHorizontal": 16,
+          "position": "absolute",
+          "right": 0,
+        }
+      }
+    >
+      <View
+        pointerEvents="none"
+        style={
+          [
+            {
+              "alignItems": "center",
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+            },
+            {},
+          ]
+        }
+      >
+        <Text
+          className="font-mono-bold text-headline text-ink "
+          numberOfLines={1}
+        >
+          AI Models
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      />
+    </View>
+  </View>
+</View>
+`;
